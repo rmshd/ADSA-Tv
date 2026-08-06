@@ -5,7 +5,7 @@ import {
   Trash2, Wifi, Database, ShieldCheck
 } from 'lucide-react';
 import { SystemSettings } from '../types';
-import { api, ApiUser, getToken } from '../api';
+import { api, ApiUser } from '../api';
 
 interface SettingsViewProps {
   settings: SystemSettings;
@@ -132,9 +132,8 @@ export default function SettingsView({ settings, setSettings, addToast, resetAll
 
   const testTvConnection = async () => {
     try {
-      const response = await fetch(`/api/tv-state?_=${Date.now()}`, { cache: 'no-store' });
-      const data = await response.json();
-      if (!response.ok || !data.success) throw new Error(data.message || 'TV state unavailable');
+      const data: any = await api('/api/tv-state');
+      if (!data.success) throw new Error(data.message || 'TV state unavailable');
       const tv: any = await api('/api/tv-status');
       addToast(tv.connected ? 'TV Player is connected and responding.' : 'TV page is reachable, but no recent TV heartbeat was received.', tv.connected ? 'success' : 'info');
       await refreshStatus(false);
@@ -183,9 +182,8 @@ export default function SettingsView({ settings, setSettings, addToast, resetAll
 
   const exportBackup = async () => {
     try {
-      const response = await fetch('/api/backup/export', { headers: { Authorization: `Bearer ${getToken()}` } });
-      if (!response.ok) throw new Error('Backup export failed');
-      const blob = await response.blob();
+      const backup: any = await api('/api/backup/export');
+      const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const anchor = document.createElement('a');
       anchor.href = url;

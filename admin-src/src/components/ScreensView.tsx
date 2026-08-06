@@ -22,13 +22,11 @@ interface ScreensViewProps {
   addToast: (message: string, type?: 'success' | 'error' | 'info') => void;
   initialSpecialMessage: { presetId: string; title: string; caption: string; time: string; active: boolean };
   onSaveSpecialMessage: (value: { presetId: string; title: string; caption: string; time: string; active: boolean }) => Promise<any>;
-  initialCommitteePoster: { mediaId: string; meetingDate: string; meetingTime: string; showOnMainScreen: boolean };
-  onSaveCommitteePoster: (value: { mediaId: string; meetingDate: string; meetingTime: string; showOnMainScreen: boolean }) => Promise<any>;
   onPublish: (slides: Slide[]) => Promise<any>;
   onMediaUploaded: (media: MediaFile) => void;
 }
 
-export default function ScreensView({ slides, setSlides, presets, mediaFiles, addToast, initialSpecialMessage, onSaveSpecialMessage, initialCommitteePoster, onSaveCommitteePoster, onPublish, onMediaUploaded }: ScreensViewProps) {
+export default function ScreensView({ slides, setSlides, presets, mediaFiles, addToast, initialSpecialMessage, onSaveSpecialMessage, onPublish, onMediaUploaded }: ScreensViewProps) {
   // Unsaved changes state tracking
   const [isDirty, setIsDirty] = useState<boolean>(false);
 
@@ -102,13 +100,6 @@ export default function ScreensView({ slides, setSlides, presets, mediaFiles, ad
 
   // Current selected layout zone inside standard layouts
   const [selectedZoneId, setSelectedZoneId] = useState<string>('zone-1');
-
-  // Working Committee Poster Form
-  const [posterDate, setPosterDate] = useState(initialCommitteePoster.meetingDate || '');
-  const [posterTime, setPosterTime] = useState(initialCommitteePoster.meetingTime || '');
-  const [posterMediaId, setPosterMediaId] = useState(initialCommitteePoster.mediaId || '');
-  const [showPosterOnMain, setShowPosterOnMain] = useState(!!initialCommitteePoster.showOnMainScreen);
-  useEffect(() => { setPosterDate(initialCommitteePoster.meetingDate || ''); setPosterTime(initialCommitteePoster.meetingTime || ''); setPosterMediaId(initialCommitteePoster.mediaId || ''); setShowPosterOnMain(!!initialCommitteePoster.showOnMainScreen); }, [initialCommitteePoster]);
 
   // Interactive Playlist Preview Modal State
   const [isPreviewPlaylistOpen, setIsPreviewPlaylistOpen] = useState<boolean>(false);
@@ -2003,72 +1994,6 @@ export default function ScreensView({ slides, setSlides, presets, mediaFiles, ad
             SAVE & PUBLISH CURRENT PLAYLIST
           </button>
         </div>
-      </section>
-
-      {/* 3. Working Committee Poster */}
-      <section className="frosted-glass rounded-3xl p-6 shadow-md border border-white/50">
-        <h2 className="font-sans text-xl font-black text-on-surface mb-6">Working Committee Poster</h2>
-        
-        <div className="flex flex-col md:flex-row gap-6">
-          {/* Image Preview */}
-          <div className="w-full md:w-1/3 flex flex-col items-center">
-            <div className="w-[140px] h-[200px] rounded-2xl border border-white/60 overflow-hidden relative group bg-white/30 cursor-pointer shadow-md">
-              <img 
-                className="w-full h-full object-cover transition-transform group-hover:scale-105 duration-300" 
-                src={getMediaItem(posterMediaId)?.url || '/assets/committee-placeholder.svg'} 
-                alt="Working Committee template" 
-              />
-              <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-xs">
-                <Edit2 className="w-8 h-8 text-white" />
-              </div>
-            </div>
-            <span className="text-xs text-on-surface-variant font-bold mt-3">Poster Preview</span>
-            <button 
-              onClick={() => { const firstPoster = mediaFiles.find(m => m.type === 'poster' || m.type === 'image'); if (firstPoster) { setPosterMediaId(firstPoster.id); addToast(`Selected ${firstPoster.name}`, 'info'); } else addToast('Upload a poster in Content Library first.', 'error'); }}
-              className="text-[#078AF0] font-sans font-extrabold text-xs mt-1.5 hover:underline cursor-pointer"
-            >
-              Replace Template
-            </button>
-          </div>
-
-          {/* Form Settings */}
-          <div className="flex-1 space-y-4 flex flex-col justify-center">
-            <div>
-              <label className="block text-xs font-extrabold text-on-surface-variant/80 uppercase tracking-wider mb-1.5 ml-3">Meeting Date</label>
-              <div className="relative">
-                <input 
-                  type="date"
-                  value={posterDate}
-                  onChange={(e) => setPosterDate(e.target.value)}
-                  className="w-full bg-white/50 border border-white/60 rounded-full px-5 py-3 text-sm font-semibold text-[#0d1b36] focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary outline-none shadow-sm"
-                />
-              </div>
-            </div>
-
-            <div>
-              <label className="block text-xs font-extrabold text-on-surface-variant/80 uppercase tracking-wider mb-1.5 ml-3">Meeting Time</label>
-              <div className="relative">
-                <input 
-                  type="time"
-                  value={posterTime}
-                  onChange={(e) => setPosterTime(e.target.value)}
-                  className="w-full bg-white/50 border border-white/60 rounded-full px-5 py-3 text-sm font-semibold text-[#0d1b36] focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary outline-none shadow-sm"
-                />
-              </div>
-            </div>
-            <label className="flex items-center justify-between bg-white/60 border border-white/70 rounded-2xl px-4 py-3 text-xs font-black text-[#0d1b36]">
-              Show on Main Screen
-              <input type="checkbox" checked={showPosterOnMain} onChange={(e) => setShowPosterOnMain(e.target.checked)} className="w-5 h-5" />
-            </label>
-          </div>
-        </div>
-
-        <button 
-          onClick={async () => { try { await onSaveCommitteePoster({ mediaId: posterMediaId, meetingDate: posterDate, meetingTime: posterTime, showOnMainScreen: showPosterOnMain }); addToast(`Poster updated for ${posterDate || 'selected date'} at ${posterTime || 'selected time'}!`, 'success'); } catch (error: any) { addToast(error?.message || 'Unable to update poster', 'error'); } }}
-          className="w-full gradient-btn font-extrabold text-xs py-4 rounded-full uppercase tracking-wider shadow-md mt-6 cursor-pointer"
-        >
-          UPDATE POSTER
-        </button>
       </section>
 
       {/* Lightweight Media Selection Modal */}

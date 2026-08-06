@@ -1,7 +1,7 @@
-const SHELL='adsa-tv-shell-v16-dars-logo';
+const SHELL='adsa-tv-shell-v18-smooth-video-committee';
 self.addEventListener('install',event=>event.waitUntil(
   caches.open(SHELL)
-    .then(c=>c.addAll(['/tv/','/tv/index.html','/tv/tv.css?v=16-dars-logo','/tv/tv.js?v=16-dars-logo','/assets/logo.png']))
+    .then(c=>c.addAll(['/tv/','/tv/index.html','/tv/tv.css?v=18-smooth-video-committee','/tv/tv.js?v=18-smooth-video-committee','/assets/logo.png','/assets/adsa-config.js','/assets/supabase.js']))
     .then(()=>self.skipWaiting())
 ));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{

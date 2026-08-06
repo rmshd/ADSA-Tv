@@ -37,10 +37,6 @@ export default function LoginView({ onLogin }: { onLogin: (user: ApiUser) => voi
         </div>
       </div>
 
-      <p className="text-sm font-semibold text-slate-500 leading-7 mb-6 break-words">
-        سجّل الدخول لتحديث الشاشة والوسائط والمعاينة والإعدادات.
-      </p>
-
       <form onSubmit={submit} className="space-y-5 min-w-0">
         <div className="min-w-0">
           <label className="block text-sm font-extrabold text-slate-600 mr-3 mb-2">اسم المستخدم</label>

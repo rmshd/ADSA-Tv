@@ -80,6 +80,17 @@ export interface PosterTemplate {
   meetingTime?: string;
 }
 
+export interface CommitteePoster {
+  mediaId: string;
+  meetingDate: string;
+  meetingTime: string;
+  showOnMainScreen: boolean;
+  duration: number;
+  fit: 'contain' | 'cover';
+  showDetails: boolean;
+  updatedAt?: string;
+}
+
 export interface MarkRecord {
   id: string;
   date: string;

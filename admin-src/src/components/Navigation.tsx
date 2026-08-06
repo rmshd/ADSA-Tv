@@ -5,7 +5,7 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Monitor, Layers, Settings, Menu, X, Calendar, LogOut } from 'lucide-react';
+import { Monitor, Layers, Settings, Menu, X, Calendar, LogOut, UsersRound } from 'lucide-react';
 import { ApiUser } from '../api';
 
 interface NavigationProps {
@@ -21,6 +21,7 @@ export default function Navigation({ activeTab, setActiveTab, onLogout }: Naviga
   const menuItems = [
     { id: 'screens', label: 'Screens', icon: Monitor },
     { id: 'content', label: 'Content', icon: Layers },
+    { id: 'committee', label: 'Committee', icon: UsersRound },
     { id: 'sub-wings', label: 'Sub-wings', icon: Calendar },
     { id: 'settings', label: 'Settings', icon: Settings },
   ];

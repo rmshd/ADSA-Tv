@@ -7,16 +7,16 @@ import SubWingsView from './components/SubWingsView';
 import SettingsView from './components/SettingsView';
 import LoginView from './components/LoginView';
 import UsthadView from './components/UsthadView';
+import CommitteeView from './components/CommitteeView';
 import { defaultSlides, defaultPresets, defaultSubWings, defaultSettings } from './data';
-import { Slide, MediaFile, SavedPreset, SubWing, SubWingDisplay, SystemSettings } from './types';
+import { CommitteePoster, Slide, MediaFile, SavedPreset, SubWing, SubWingDisplay, SystemSettings } from './types';
 import { api, ApiUser, getToken, jsonBody, setToken } from './api';
 
 type SpecialMessage = { presetId:string; title:string; caption:string; time:string; active:boolean; updatedAt?:string };
-type CommitteePoster = { mediaId:string; meetingDate:string; meetingTime:string; showOnMainScreen:boolean; updatedAt?:string };
 type Reminder = { enabled:boolean; selectedDays:string[]; heading:string; startTime:string; endTime:string; updatedAt?:string };
 
 const emptySpecial:SpecialMessage={presetId:'Custom Message',title:'',caption:'',time:'',active:false};
-const emptyPoster:CommitteePoster={mediaId:'',meetingDate:'',meetingTime:'',showOnMainScreen:false};
+const emptyPoster:CommitteePoster={mediaId:'',meetingDate:'',meetingTime:'',showOnMainScreen:false,duration:10,fit:'contain',showDetails:true};
 const emptyReminder:Reminder={enabled:false,selectedDays:['monday'],heading:'Weekly Meeting Day',startTime:'06:00',endTime:'23:59'};
 const emptySubWingDisplay:SubWingDisplay={showRanking:true};
 
@@ -100,7 +100,8 @@ export default function App() {
   if(user.role==='usthad') return <UsthadView initial={specialMessage} presets={presets} onLogout={logout}/>;
 
   const render=()=>{
-    if(activeTab==='screens') return <ScreensView slides={slides} setSlides={setSlides} presets={presets} mediaFiles={mediaFiles} addToast={addToast} initialSpecialMessage={specialMessage} onSaveSpecialMessage={saveSpecial} initialCommitteePoster={committeePoster} onSaveCommitteePoster={savePoster} onPublish={publish} onMediaUploaded={addUploadedMedia}/>;
+    if(activeTab==='screens') return <ScreensView slides={slides} setSlides={setSlides} presets={presets} mediaFiles={mediaFiles} addToast={addToast} initialSpecialMessage={specialMessage} onSaveSpecialMessage={saveSpecial} onPublish={publish} onMediaUploaded={addUploadedMedia}/>;
+    if(activeTab==='committee') return <CommitteeView mediaFiles={mediaFiles} initial={committeePoster} onSave={savePoster} onMediaUploaded={addUploadedMedia} addToast={addToast}/>;
     if(activeTab==='content') return <ContentView mediaFiles={mediaFiles} setMediaFiles={setMediaFilesState} presets={presets} setPresets={setPresets} posters={[]} addToast={addToast} onReload={load} deleteConfirmation={settings.adminNotifications.deleteConfirmation}/>;
     if(activeTab==='sub-wings') return <SubWingsView wings={wings} setWings={setWings} addToast={addToast} reminder={reminder} setReminder={setReminder} subWingDisplay={subWingDisplay} setSubWingDisplay={setSubWingDisplay} onPublish={publishSubWings}/>;
     if(activeTab==='settings') return <SettingsView settings={settings} setSettings={setSettings} addToast={addToast} resetAllData={resetAllData} user={user} onLogout={logout} onReload={load}/>;
