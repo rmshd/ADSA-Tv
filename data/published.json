@@ -1,0 +1,236 @@
+{
+  "version": 152,
+  "publishedAt": "2026-07-21T17:25:12.817Z",
+  "slides": [
+    {
+      "id": "slide-1784654360584",
+      "name": "Slide 2",
+      "active": true,
+      "order": 1,
+      "duration": 10,
+      "playFullVideo": false,
+      "transition": {
+        "effect": "Fade",
+        "speed": "Normal"
+      },
+      "layout": {
+        "type": "large-top-two-bottom",
+        "zones": [
+          {
+            "id": "zone-1",
+            "fit": "cover",
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": 0,
+            "positionLocked": false,
+            "mediaId": "media-1784548523249-7ea7fe"
+          },
+          {
+            "id": "zone-2",
+            "fit": "cover",
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": 0,
+            "positionLocked": false,
+            "mediaId": "media-1784552102947-d80119"
+          },
+          {
+            "id": "zone-3",
+            "fit": "cover",
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": 0,
+            "positionLocked": false,
+            "mediaId": "media-1784634034010-9ef8ca"
+          }
+        ],
+        "customElements": []
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "media-1784634342463-75efd7",
+      "name": "236267.mp4",
+      "type": "video",
+      "size": "35.4 MB",
+      "sizeBytes": 37160862,
+      "url": "/uploads/videos/1784634212135-8ae0c00c-236267.mp4",
+      "fileName": "1784634212135-8ae0c00c-236267.mp4",
+      "createdAt": "2026-07-21T11:45:42.463Z",
+      "updatedAt": "2026-07-21T11:45:42.463Z"
+    },
+    {
+      "id": "media-1784634034010-9ef8ca",
+      "name": "254776.jpg",
+      "type": "image",
+      "size": "2.6 MB",
+      "sizeBytes": 2767857,
+      "url": "/uploads/images/1784634021610-c8538883-254776.jpg",
+      "fileName": "1784634021610-c8538883-254776.jpg",
+      "createdAt": "2026-07-21T11:40:34.010Z",
+      "updatedAt": "2026-07-21T11:40:34.010Z"
+    },
+    {
+      "id": "media-1784552102947-d80119",
+      "name": "second.mp4",
+      "type": "video",
+      "size": "10.5 MB",
+      "sizeBytes": 10967942,
+      "url": "/uploads/videos/1784552102719-3488d5c1-second.mp4",
+      "fileName": "1784552102719-3488d5c1-second.mp4",
+      "createdAt": "2026-07-20T12:55:02.947Z",
+      "updatedAt": "2026-07-20T12:55:02.947Z"
+    },
+    {
+      "id": "media-1784548527234-2e4756",
+      "name": "android 06-07-2026 12.48.32 AM.png",
+      "type": "image",
+      "size": "121.1 KB",
+      "sizeBytes": 124055,
+      "url": "/uploads/images/1784548527231-50940220-android-06-07-2026-12.48.32-AM.png",
+      "fileName": "1784548527231-50940220-android-06-07-2026-12.48.32-AM.png",
+      "createdAt": "2026-07-20T11:55:27.234Z",
+      "updatedAt": "2026-07-20T11:55:27.234Z"
+    },
+    {
+      "id": "media-1784548523249-7ea7fe",
+      "name": "ADSA Saving fund 02-07-2026 10.25.51 PM.png",
+      "type": "image",
+      "size": "73.1 KB",
+      "sizeBytes": 74840,
+      "url": "/uploads/images/1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png",
+      "fileName": "1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png",
+      "createdAt": "2026-07-20T11:55:23.249Z",
+      "updatedAt": "2026-07-20T11:55:23.249Z"
+    }
+  ],
+  "mediaMap": {
+    "media-1784634342463-75efd7": {
+      "id": "media-1784634342463-75efd7",
+      "name": "236267.mp4",
+      "type": "video",
+      "size": "35.4 MB",
+      "sizeBytes": 37160862,
+      "url": "/uploads/videos/1784634212135-8ae0c00c-236267.mp4",
+      "fileName": "1784634212135-8ae0c00c-236267.mp4",
+      "createdAt": "2026-07-21T11:45:42.463Z",
+      "updatedAt": "2026-07-21T11:45:42.463Z"
+    },
+    "media-1784634034010-9ef8ca": {
+      "id": "media-1784634034010-9ef8ca",
+      "name": "254776.jpg",
+      "type": "image",
+      "size": "2.6 MB",
+      "sizeBytes": 2767857,
+      "url": "/uploads/images/1784634021610-c8538883-254776.jpg",
+      "fileName": "1784634021610-c8538883-254776.jpg",
+      "createdAt": "2026-07-21T11:40:34.010Z",
+      "updatedAt": "2026-07-21T11:40:34.010Z"
+    },
+    "media-1784552102947-d80119": {
+      "id": "media-1784552102947-d80119",
+      "name": "second.mp4",
+      "type": "video",
+      "size": "10.5 MB",
+      "sizeBytes": 10967942,
+      "url": "/uploads/videos/1784552102719-3488d5c1-second.mp4",
+      "fileName": "1784552102719-3488d5c1-second.mp4",
+      "createdAt": "2026-07-20T12:55:02.947Z",
+      "updatedAt": "2026-07-20T12:55:02.947Z"
+    },
+    "media-1784548527234-2e4756": {
+      "id": "media-1784548527234-2e4756",
+      "name": "android 06-07-2026 12.48.32 AM.png",
+      "type": "image",
+      "size": "121.1 KB",
+      "sizeBytes": 124055,
+      "url": "/uploads/images/1784548527231-50940220-android-06-07-2026-12.48.32-AM.png",
+      "fileName": "1784548527231-50940220-android-06-07-2026-12.48.32-AM.png",
+      "createdAt": "2026-07-20T11:55:27.234Z",
+      "updatedAt": "2026-07-20T11:55:27.234Z"
+    },
+    "media-1784548523249-7ea7fe": {
+      "id": "media-1784548523249-7ea7fe",
+      "name": "ADSA Saving fund 02-07-2026 10.25.51 PM.png",
+      "type": "image",
+      "size": "73.1 KB",
+      "sizeBytes": 74840,
+      "url": "/uploads/images/1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png",
+      "fileName": "1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png",
+      "createdAt": "2026-07-20T11:55:23.249Z",
+      "updatedAt": "2026-07-20T11:55:23.249Z"
+    }
+  },
+  "specialMessage": {
+    "presetId": "Custom Message",
+    "title": "Sjjsjs",
+    "caption": "Zjzjjzjsjjdjdjd",
+    "time": "12:00",
+    "active": true,
+    "updatedAt": "2026-07-21T17:25:12.805Z"
+  },
+  "committeePoster": {
+    "mediaId": "",
+    "meetingDate": "",
+    "meetingTime": "",
+    "showOnMainScreen": false,
+    "updatedAt": "2026-07-21T04:00:32.294Z"
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "id": "wing-1784634432595",
+      "name": "Adsa"
+    }
+  ],
+  "bestWing": {
+    "id": "wing-1784634432595",
+    "name": "Adsa"
+  },
+  "reminder": {
+    "enabled": true,
+    "selectedDays": [
+      "monday",
+      "thursday",
+      "tuesday",
+      "wednesday",
+      "friday",
+      "saturday",
+      "sunday"
+    ],
+    "heading": "Weekly Meeting Day",
+    "startTime": "06:00",
+    "endTime": "23:59",
+    "updatedAt": "2026-07-21T11:47:23.235Z"
+  },
+  "settings": {
+    "serverStatus": "online",
+    "tvPlayerConnected": true,
+    "lastSyncTime": "2026-07-21T08:54:50.541Z",
+    "tvRotation": "90° CW",
+    "fullscreenMode": true,
+    "keepScreenAwake": true,
+    "defaultImageDuration": "10 Seconds",
+    "playFullVideo": true,
+    "repeatPlaylist": true,
+    "downloadBeforePlayback": true,
+    "offlineCache": true,
+    "autoSync": true,
+    "syncInterval": "30 Seconds",
+    "mediaSize": "12.0 MB",
+    "cacheSize": "466 B",
+    "compactCards": false,
+    "adminNotifications": {
+      "successMessages": true,
+      "uploadCompletion": true,
+      "offlineWarning": true,
+      "deleteConfirmation": true
+    },
+    "tvLastSeen": "2026-07-21T08:53:54.126Z",
+    "orientationRatio": "9:16 Portrait",
+    "videoSoundEnabled": false
+  },
+  "publicBaseUrl": "http://localhost:6060",
+  "subWingDisplay": {}
+}

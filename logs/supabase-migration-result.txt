@@ -1,0 +1,33 @@
+ADSA Updates — Supabase Core Migration Result
+=============================================
+
+Result: PASS
+Generated: 2026-07-22T05:22:52.133Z
+Local backup: E:\supa\ADSA-UPDATES-FULL-FRESH-FINAL-supabase-CLEAN\backups\supabase-migration-2026-07-22T05-21-18-311Z
+
+Storage
+-------
+UPLOADED         videos/1784634212135-8ae0c00c-236267.mp4
+UPLOADED         images/1784634021610-c8538883-254776.jpg
+UPLOADED         videos/1784552102719-3488d5c1-second.mp4
+UPLOADED         images/1784548527231-50940220-android-06-07-2026-12.48.32-AM.png
+UPLOADED         images/1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png
+
+Database
+--------
+Media rows: 5
+Message presets: 4
+App state rows: 1
+Published state rows: 1
+Special message rows: 1
+
+Verification
+------------
+Storage objects: 5
+Cloud media rows: 5
+Cloud presets: 4
+Published version: 152
+
+Historical activity logs deferred: 655
+
+PASS: Core data and media were migrated successfully.

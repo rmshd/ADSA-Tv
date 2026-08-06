@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-07-22T04:59:20.545Z",
+  "mode": "READ_ONLY_PREFLIGHT",
+  "supabase": {
+    "url": "https://xnboqngkspfbswldgnkz.supabase.co",
+    "bucket": "adsa-media",
+    "bucketPublic": true,
+    "bucketFileSizeLimit": 52428800,
+    "bucketAllowedMimeTypes": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "video/mp4",
+      "video/webm"
+    ],
+    "rootObjectCount": 0,
+    "tableCounts": {
+      "profiles": 2,
+      "app_state": 1,
+      "published_state": 1,
+      "message_presets": 0,
+      "special_message": 1,
+      "media": 0,
+      "activity_logs": 0
+    },
+    "roles": {
+      "admin": "admin",
+      "usthad": "usthad"
+    }
+  },
+  "local": {
+    "slides": 1,
+    "presets": 4,
+    "wings": 1,
+    "mediaRecords": 5,
+    "publishedVersion": 152,
+    "totalMediaBytes": 51095556,
+    "totalMediaSize": "48.73 MB",
+    "media": [
+      {
+        "id": "media-1784634342463-75efd7",
+        "name": "236267.mp4",
+        "type": "video",
+        "fileName": "1784634212135-8ae0c00c-236267.mp4",
+        "bytes": 37160862,
+        "size": "35.44 MB",
+        "mimeType": "video/mp4",
+        "sha256": "9d0125445f9e21643d5dddc966565f755a5618e19f9669db843305a5fc31e860",
+        "localPath": "uploads/videos/1784634212135-8ae0c00c-236267.mp4"
+      },
+      {
+        "id": "media-1784634034010-9ef8ca",
+        "name": "254776.jpg",
+        "type": "image",
+        "fileName": "1784634021610-c8538883-254776.jpg",
+        "bytes": 2767857,
+        "size": "2.64 MB",
+        "mimeType": "image/jpeg",
+        "sha256": "cfa83fd3102eb494fec764b2f95bce175193378f12e20e20f150a73e8426105f",
+        "localPath": "uploads/images/1784634021610-c8538883-254776.jpg"
+      },
+      {
+        "id": "media-1784552102947-d80119",
+        "name": "second.mp4",
+        "type": "video",
+        "fileName": "1784552102719-3488d5c1-second.mp4",
+        "bytes": 10967942,
+        "size": "10.46 MB",
+        "mimeType": "video/mp4",
+        "sha256": "b9bbecb1cc5b21e0781147d854f389e34c75cb67cd6eb6e58305bf599b9d1772",
+        "localPath": "uploads/videos/1784552102719-3488d5c1-second.mp4"
+      },
+      {
+        "id": "media-1784548527234-2e4756",
+        "name": "android 06-07-2026 12.48.32 AM.png",
+        "type": "image",
+        "fileName": "1784548527231-50940220-android-06-07-2026-12.48.32-AM.png",
+        "bytes": 124055,
+        "size": "121.15 KB",
+        "mimeType": "image/png",
+        "sha256": "b6828839dbfa79eb19e6b640927fadd1ad19d800184c5584ffa77b20e90789d8",
+        "localPath": "uploads/images/1784548527231-50940220-android-06-07-2026-12.48.32-AM.png"
+      },
+      {
+        "id": "media-1784548523249-7ea7fe",
+        "name": "ADSA Saving fund 02-07-2026 10.25.51 PM.png",
+        "type": "image",
+        "fileName": "1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png",
+        "bytes": 74840,
+        "size": "73.09 KB",
+        "mimeType": "image/png",
+        "sha256": "c7bbf63eab87bdea9d1c5bc9a9589910b5ca21d6c48280ee4733b3cd9a3d3e6f",
+        "localPath": "uploads/images/1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png"
+      }
+    ]
+  },
+  "checks": {
+    "envFileFound": true,
+    "credentialsFormatValid": true,
+    "databaseReachable": true,
+    "expectedTablesReachable": true,
+    "rolesValid": true,
+    "bucketValid": true,
+    "localJsonValid": true,
+    "localMediaValid": true,
+    "writesPerformed": false
+  },
+  "result": "PASS"
+}

@@ -1,0 +1,43 @@
+ADSA Updates — Supabase Preflight
+=================================
+
+Result: PASS
+Mode: READ ONLY — no database or Storage writes were performed
+Generated: 2026-07-22T04:59:20.545Z
+
+Supabase
+--------
+URL: https://xnboqngkspfbswldgnkz.supabase.co
+Bucket: adsa-media
+Bucket public: true
+Bucket root objects: 0
+Roles: admin=admin, usthad=usthad
+
+Current cloud row counts
+------------------------
+profiles: 2
+app_state: 1
+published_state: 1
+message_presets: 0
+special_message: 1
+media: 0
+activity_logs: 0
+
+Local project
+-------------
+Slides: 1
+Presets: 4
+Wings: 1
+Media records/files: 5
+Total media: 48.73 MB
+Published version: 152
+
+Media files
+-----------
+video   35.44 MB  1784634212135-8ae0c00c-236267.mp4
+image    2.64 MB  1784634021610-c8538883-254776.jpg
+video   10.46 MB  1784552102719-3488d5c1-second.mp4
+image  121.15 KB  1784548527231-50940220-android-06-07-2026-12.48.32-AM.png
+image   73.09 KB  1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png
+
+PASS: The project is ready for the controlled migration step.

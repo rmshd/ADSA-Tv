@@ -1,0 +1,165 @@
+{
+  "slides": [
+    {
+      "id": "slide-1784654360584",
+      "name": "Slide 2",
+      "active": true,
+      "order": 1,
+      "duration": 10,
+      "playFullVideo": false,
+      "transition": {
+        "effect": "Fade",
+        "speed": "Normal"
+      },
+      "layout": {
+        "type": "large-top-two-bottom",
+        "zones": [
+          {
+            "id": "zone-1",
+            "fit": "cover",
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": 0,
+            "positionLocked": false,
+            "mediaId": "media-1784548523249-7ea7fe"
+          },
+          {
+            "id": "zone-2",
+            "fit": "cover",
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": 0,
+            "positionLocked": false,
+            "mediaId": "media-1784552102947-d80119"
+          },
+          {
+            "id": "zone-3",
+            "fit": "cover",
+            "scale": 1,
+            "offsetX": 0,
+            "offsetY": 0,
+            "positionLocked": false,
+            "mediaId": "media-1784634034010-9ef8ca"
+          }
+        ],
+        "customElements": []
+      }
+    }
+  ],
+  "presets": [
+    {
+      "id": "preset-assembly",
+      "type": "assembly",
+      "name": "Morning Assembly",
+      "title": "Morning Assembly",
+      "caption": "All students are requested to gather.",
+      "time": "08:00",
+      "icon": "Sun"
+    },
+    {
+      "id": "preset-khatm",
+      "type": "khatm",
+      "name": "Khatm Dua",
+      "title": "Khatm Dua",
+      "caption": "Please gather in the main prayer hall.",
+      "time": "13:30",
+      "icon": "BookOpen"
+    },
+    {
+      "id": "preset-dua",
+      "type": "dua",
+      "name": "Dua Majlis",
+      "title": "Dua Majlis",
+      "caption": "Collective prayer and spiritual remembrance session.",
+      "time": "19:00",
+      "icon": "Users"
+    },
+    {
+      "id": "preset-emergency",
+      "type": "emergency",
+      "name": "Emergency Announcement",
+      "title": "Urgent Announcement",
+      "caption": "Please follow the instructions from the management.",
+      "time": "",
+      "icon": "AlertTriangle"
+    }
+  ],
+  "specialMessage": {
+    "presetId": "Custom Message",
+    "title": "Sjjsjs",
+    "caption": "Zjzjjzjsjjdjdjd",
+    "time": "12:00",
+    "active": true,
+    "updatedAt": "2026-07-21T17:25:12.805Z"
+  },
+  "committeePoster": {
+    "mediaId": "",
+    "meetingDate": "",
+    "meetingTime": "",
+    "showOnMainScreen": false,
+    "updatedAt": "2026-07-21T04:00:32.294Z"
+  },
+  "wings": [
+    {
+      "id": "wing-1784634432595",
+      "name": "Adsa",
+      "status": "active",
+      "marks": 10,
+      "order": 1,
+      "history": [
+        {
+          "id": "mrec-1784634438548",
+          "date": "Jul 21",
+          "reason": "Djdj",
+          "points": 10
+        }
+      ]
+    }
+  ],
+  "reminder": {
+    "enabled": true,
+    "selectedDays": [
+      "monday",
+      "thursday",
+      "tuesday",
+      "wednesday",
+      "friday",
+      "saturday",
+      "sunday"
+    ],
+    "heading": "Weekly Meeting Day",
+    "startTime": "06:00",
+    "endTime": "23:59",
+    "updatedAt": "2026-07-21T11:47:23.235Z"
+  },
+  "settings": {
+    "serverStatus": "online",
+    "tvPlayerConnected": true,
+    "lastSyncTime": "2026-07-21T17:25:12.816Z",
+    "tvRotation": "90° CW",
+    "fullscreenMode": true,
+    "keepScreenAwake": true,
+    "defaultImageDuration": "10 Seconds",
+    "playFullVideo": true,
+    "repeatPlaylist": true,
+    "downloadBeforePlayback": true,
+    "offlineCache": true,
+    "autoSync": true,
+    "syncInterval": "30 Seconds",
+    "mediaSize": "48.7 MB",
+    "cacheSize": "378 B",
+    "compactCards": false,
+    "adminNotifications": {
+      "successMessages": true,
+      "uploadCompletion": true,
+      "offlineWarning": true,
+      "deleteConfirmation": true
+    },
+    "tvLastSeen": "2026-07-22T02:50:44.024Z",
+    "orientationRatio": "9:16 Portrait",
+    "videoSoundEnabled": false
+  },
+  "publishedVersion": 152,
+  "updatedAt": "2026-07-22T01:59:50.391Z",
+  "subWingDisplay": {}
+}

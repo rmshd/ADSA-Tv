@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #078AF0;
+  --color-on-surface: #0d1b36;
+  --color-on-background: #0d1b36;
+  --color-on-surface-variant: #526174;
+  --color-outline-variant: #a9b8c8;
+  --color-tertiary-container: #1677c8;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #ffffff;
+  min-height: 100vh;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.frosted-glass {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 8px 32px 0 rgba(7, 138, 240, 0.06);
+}
+
+.glass-card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #DCEAF3;
+  box-shadow: 0px 4px 20px rgba(7, 138, 240, 0.08);
+}
+
+.card-shadow {
+  box-shadow: 0px 4px 20px rgba(7, 138, 240, 0.08);
+}
+
+.gradient-btn {
+  background: linear-gradient(135deg, #078AF0 0%, #0069bd 100%);
+  color: white;
+  transition: all 0.2s ease-in-out;
+}
+
+.gradient-btn:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.gradient-btn:active {
+  transform: translateY(1px);
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #005da6 0%, #0076d0 100%);
+}
+
+/* Hide scrollbars */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+.primary-gradient { background: linear-gradient(135deg, #078AF0 0%, #0069bd 100%); }
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Arabic / RTL Usthad portal */
+.rtl-app {
+  direction: rtl;
+  font-family: "Noto Sans Arabic", "Noto Kufi Arabic", Tahoma, Arial, "Segoe UI", sans-serif;
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+}
+
+.rtl-app input,
+.rtl-app textarea,
+.rtl-app select,
+.rtl-app button {
+  font-family: inherit;
+}
+
+.rtl-app input,
+.rtl-app textarea,
+.rtl-app select {
+  max-width: 100%;
+}
+
+.rtl-app textarea {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.rtl-app h1,
+.rtl-app h2,
+.rtl-app p,
+.rtl-app span,
+.rtl-app label,
+.rtl-app button {
+  overflow-wrap: anywhere;
+}
+
+.rtl-app input[lang="ar"],
+.rtl-app textarea[lang="ar"] {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+}

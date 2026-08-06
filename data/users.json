@@ -1,0 +1,14 @@
+[
+  {
+    "username": "admin",
+    "role": "admin",
+    "passwordHash": "c1c94a8e5ba4b157743c77c68a824c4c:4693c4d98de446fae003f69457dd2f8bcdc15638e59894d952fa6319139f423492d84d22ef0a3ed940226c912cf7f23a14f1b4cd1b7c553db1462784fc4b3dd0",
+    "mustChangePassword": true
+  },
+  {
+    "username": "usthad",
+    "role": "usthad",
+    "passwordHash": "0b4e7abd33ee36e024b5e58e125b18a2:b9da6d30ea49e055f7fae412447effb5e98aab141e7ecf0db534f5277b40ef76daabf7cfa13be2f1bad0f75a5e4c3185615dce57b4faa7bf4a15010a5bba76ae",
+    "mustChangePassword": true
+  }
+]

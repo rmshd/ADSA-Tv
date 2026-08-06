@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-07-22T05:19:43.112Z",
+  "mode": "READ_ONLY_MIGRATION_PLAN",
+  "writesPerformed": false,
+  "configuration": {
+    "supabaseUrl": "https://xnboqngkspfbswldgnkz.supabase.co",
+    "bucket": "adsa-media"
+  },
+  "local": {
+    "slides": 1,
+    "presets": 4,
+    "wings": 1,
+    "mediaFiles": 5,
+    "totalMediaBytes": 51095556,
+    "totalMediaSize": "48.73 MB",
+    "publishedVersion": 152,
+    "activityLogsDeferred": 655
+  },
+  "uploads": {
+    "standardCount": 5,
+    "resumableCount": 0,
+    "files": [
+      {
+        "id": "media-1784634342463-75efd7",
+        "name": "236267.mp4",
+        "type": "video",
+        "sizeBytes": 37160862,
+        "size": "35.44 MB",
+        "storagePath": "videos/1784634212135-8ae0c00c-236267.mp4",
+        "mimeType": "video/mp4",
+        "uploadMethod": "STANDARD",
+        "sha256": "9d0125445f9e21643d5dddc966565f755a5618e19f9669db843305a5fc31e860"
+      },
+      {
+        "id": "media-1784634034010-9ef8ca",
+        "name": "254776.jpg",
+        "type": "image",
+        "sizeBytes": 2767857,
+        "size": "2.64 MB",
+        "storagePath": "images/1784634021610-c8538883-254776.jpg",
+        "mimeType": "image/jpeg",
+        "uploadMethod": "STANDARD",
+        "sha256": "cfa83fd3102eb494fec764b2f95bce175193378f12e20e20f150a73e8426105f"
+      },
+      {
+        "id": "media-1784552102947-d80119",
+        "name": "second.mp4",
+        "type": "video",
+        "sizeBytes": 10967942,
+        "size": "10.46 MB",
+        "storagePath": "videos/1784552102719-3488d5c1-second.mp4",
+        "mimeType": "video/mp4",
+        "uploadMethod": "STANDARD",
+        "sha256": "b9bbecb1cc5b21e0781147d854f389e34c75cb67cd6eb6e58305bf599b9d1772"
+      },
+      {
+        "id": "media-1784548527234-2e4756",
+        "name": "android 06-07-2026 12.48.32 AM.png",
+        "type": "image",
+        "sizeBytes": 124055,
+        "size": "121.15 KB",
+        "storagePath": "images/1784548527231-50940220-android-06-07-2026-12.48.32-AM.png",
+        "mimeType": "image/png",
+        "uploadMethod": "STANDARD",
+        "sha256": "b6828839dbfa79eb19e6b640927fadd1ad19d800184c5584ffa77b20e90789d8"
+      },
+      {
+        "id": "media-1784548523249-7ea7fe",
+        "name": "ADSA Saving fund 02-07-2026 10.25.51 PM.png",
+        "type": "image",
+        "sizeBytes": 74840,
+        "size": "73.09 KB",
+        "storagePath": "images/1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png",
+        "mimeType": "image/png",
+        "uploadMethod": "STANDARD",
+        "sha256": "c7bbf63eab87bdea9d1c5bc9a9589910b5ca21d6c48280ee4733b3cd9a3d3e6f"
+      }
+    ]
+  },
+  "cloudBeforeMigration": {
+    "counts": {
+      "profiles": 2,
+      "app_state": 1,
+      "published_state": 1,
+      "message_presets": 0,
+      "special_message": 1,
+      "media": 0,
+      "activity_logs": 0
+    },
+    "appState": {
+      "id": 1,
+      "state_json": {},
+      "updated_at": "2026-07-22T03:39:59.386775+00:00"
+    },
+    "publishedState": {
+      "id": 1,
+      "version": 0,
+      "state_json": {},
+      "published_at": "2026-07-22T03:39:59.386775+00:00"
+    },
+    "storage": {
+      "images": [],
+      "videos": [],
+      "posters": [],
+      "backgrounds": []
+    }
+  },
+  "plannedWrites": {
+    "storageObjects": 5,
+    "mediaRows": 5,
+    "presetRows": 4,
+    "appStateRows": 1,
+    "publishedStateRows": 1,
+    "specialMessageRows": 1,
+    "activityLogRows": 0
+  },
+  "deferred": [
+    "655 historical activity log rows",
+    "Admin/TV frontend integration",
+    "Cloud hosting and Android URL changes"
+  ],
+  "result": "READY_FOR_CONTROLLED_EXECUTION"
+}

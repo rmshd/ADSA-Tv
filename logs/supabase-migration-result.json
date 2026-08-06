@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-07-22T05:22:52.133Z",
+  "mode": "CONTROLLED_EXECUTION",
+  "result": "PASS",
+  "writesPerformed": true,
+  "localBackupDirectory": "E:\\supa\\ADSA-UPDATES-FULL-FRESH-FINAL-supabase-CLEAN\\backups\\supabase-migration-2026-07-22T05-21-18-311Z",
+  "uploaded": [
+    {
+      "id": "media-1784634342463-75efd7",
+      "storagePath": "videos/1784634212135-8ae0c00c-236267.mp4",
+      "result": "UPLOADED",
+      "publicUrl": "https://xnboqngkspfbswldgnkz.supabase.co/storage/v1/object/public/adsa-media/videos/1784634212135-8ae0c00c-236267.mp4"
+    },
+    {
+      "id": "media-1784634034010-9ef8ca",
+      "storagePath": "images/1784634021610-c8538883-254776.jpg",
+      "result": "UPLOADED",
+      "publicUrl": "https://xnboqngkspfbswldgnkz.supabase.co/storage/v1/object/public/adsa-media/images/1784634021610-c8538883-254776.jpg"
+    },
+    {
+      "id": "media-1784552102947-d80119",
+      "storagePath": "videos/1784552102719-3488d5c1-second.mp4",
+      "result": "UPLOADED",
+      "publicUrl": "https://xnboqngkspfbswldgnkz.supabase.co/storage/v1/object/public/adsa-media/videos/1784552102719-3488d5c1-second.mp4"
+    },
+    {
+      "id": "media-1784548527234-2e4756",
+      "storagePath": "images/1784548527231-50940220-android-06-07-2026-12.48.32-AM.png",
+      "result": "UPLOADED",
+      "publicUrl": "https://xnboqngkspfbswldgnkz.supabase.co/storage/v1/object/public/adsa-media/images/1784548527231-50940220-android-06-07-2026-12.48.32-AM.png"
+    },
+    {
+      "id": "media-1784548523249-7ea7fe",
+      "storagePath": "images/1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png",
+      "result": "UPLOADED",
+      "publicUrl": "https://xnboqngkspfbswldgnkz.supabase.co/storage/v1/object/public/adsa-media/images/1784548523245-2ceb4968-ADSA-Saving-fund-02-07-2026-10.25.51-PM.png"
+    }
+  ],
+  "database": {
+    "mediaRows": 5,
+    "presetRows": 4,
+    "appStateRows": 1,
+    "publishedStateRows": 1,
+    "specialMessageRows": 1
+  },
+  "verification": {
+    "passed": true,
+    "errors": [],
+    "counts": {
+      "media": 5,
+      "message_presets": 4
+    },
+    "storageCount": 5,
+    "publishedVersion": 152
+  },
+  "activityLogsDeferred": 655
+}
